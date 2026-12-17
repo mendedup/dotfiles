@@ -1,8 +1,7 @@
 ;; -*- lexical-binding: t; -*-
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/"))
-
-(add-to-list 'default-frame-alist '(font . "Iosevka-14"))   
+(add-to-list 'default-frame-alist '(font . "JetBrainsMono Nerd Font 20"))
 
 (tool-bar-mode -1)
 (menu-bar-mode -1)
@@ -20,9 +19,13 @@
 (setopt tab-width 4)
 (setopt eldoc-idle-delay 0)
 (setopt show-paren-delay 0)
+(global-company-mode 1)
+(setopt company-idle-delay 0)
 
-
-(use-package gruber-darker-theme
+(use-package catppuccin-theme
   :ensure t
   :config
-  (load-theme 'gruber-darker t))
+  (load-theme 'catppuccin :no-confirm))
+
+(use-package company
+  :ensure t)

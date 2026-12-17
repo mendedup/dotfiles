@@ -25,6 +25,11 @@ bindsym $mod+d exec wmenu-run
 bindsym $mod+q kill
 bindsym $mod+v floating toggle
 
+bindsym F11 fullscreen
+
+bindsym $mod+Shift+s move to scratchpad
+bindsym $mod+s scratchpad show
+
 bindsym $mod+n focus down
 bindsym $mod+p focus up
 bindsym $mod+f focus right
